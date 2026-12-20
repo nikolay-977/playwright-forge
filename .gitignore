@@ -21,3 +21,6 @@ Thumbs.db
 
 # Local env
 .env
+
+# Allure CLI (local)
+.allure/
