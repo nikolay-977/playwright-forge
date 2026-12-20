@@ -454,6 +454,13 @@ mvn -o test -Dtest='herokuapp.tests.AuthPagesTest'
 mvn -DskipTests compile
 ```
 
+## Автор
+
+**Kostin Nikolay Alexandrovich**
+
+- Telegram: [@nikolay_977](https://t.me/nikolay_977)
+- E-mail: [nikolay-2708@yandex.ru](mailto:nikolay-2708@yandex.ru)
+
 ## Лицензия
 
 [MIT](LICENSE)

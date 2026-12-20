@@ -12,6 +12,14 @@
     <name>Playwright Page Factory</name>
     <description>Playwright Page Factory (Java)</description>
 
+    <developers>
+        <developer>
+            <name>Kostin Nikolay Alexandrovich</name>
+            <email>nikolay-2708@yandex.ru</email>
+            <url>https://t.me/nikolay_977</url>
+        </developer>
+    </developers>
+
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
