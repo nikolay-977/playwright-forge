@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔨 PlaywrightForge
+# 🔨 Playwright Forge
 
 **Декларативная Page Object фабрика для Playwright (Java)**
 
