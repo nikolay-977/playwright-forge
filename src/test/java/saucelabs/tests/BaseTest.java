@@ -1,6 +1,6 @@
 package saucelabs.tests;
 
-import ru.playwright.factory.ui.BaseUiTest;
+import ru.playwright.forge.ui.BaseUiTest;
 
 public class BaseTest extends BaseUiTest {
 }

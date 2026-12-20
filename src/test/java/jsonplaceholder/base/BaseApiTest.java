@@ -1,14 +1,14 @@
 package jsonplaceholder.base;
 
 import org.junit.jupiter.api.extension.ExtendWith;
-import ru.playwright.factory.listener.TestFailureWatcher;
+import ru.playwright.forge.listener.TestFailureWatcher;
 
 import com.microsoft.playwright.Playwright;
 import jsonplaceholder.api.JsonPlaceholderClient;
-import ru.playwright.factory.config.TestConfig;
-import ru.playwright.factory.config.TestConfigProvider;
-import ru.playwright.factory.listener.FailureArtifactProvider;
-import ru.playwright.factory.listener.FailureArtifacts;
+import ru.playwright.forge.config.TestConfig;
+import ru.playwright.forge.config.TestConfigProvider;
+import ru.playwright.forge.listener.FailureArtifactProvider;
+import ru.playwright.forge.listener.FailureArtifacts;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;

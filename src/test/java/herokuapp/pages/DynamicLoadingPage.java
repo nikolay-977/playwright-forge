@@ -1,15 +1,15 @@
 package herokuapp.pages;
 
-import ru.playwright.factory.annotation.Required;
+import ru.playwright.forge.annotation.Required;
 
 import io.qameta.allure.Step;
-import ru.playwright.factory.annotation.ElementTitle;
-import ru.playwright.factory.annotation.FindByXpath;
-import ru.playwright.factory.annotation.PageObject;
-import ru.playwright.factory.config.TestConfigProvider;
-import ru.playwright.factory.element.Button;
-import ru.playwright.factory.element.Div;
-import ru.playwright.factory.element.Link;
+import ru.playwright.forge.annotation.ElementTitle;
+import ru.playwright.forge.annotation.FindByXpath;
+import ru.playwright.forge.annotation.PageObject;
+import ru.playwright.forge.config.TestConfigProvider;
+import ru.playwright.forge.element.Button;
+import ru.playwright.forge.element.Div;
+import ru.playwright.forge.element.Link;
 import com.microsoft.playwright.assertions.LocatorAssertions;
 
 @PageObject(name = "Dynamic Loading")

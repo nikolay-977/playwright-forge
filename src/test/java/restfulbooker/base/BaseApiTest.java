@@ -1,7 +1,7 @@
 package restfulbooker.base;
 
 import org.junit.jupiter.api.extension.ExtendWith;
-import ru.playwright.factory.listener.TestFailureWatcher;
+import ru.playwright.forge.listener.TestFailureWatcher;
 
 import com.microsoft.playwright.Playwright;
 import org.junit.jupiter.api.AfterAll;
@@ -13,12 +13,12 @@ import org.junit.jupiter.api.TestInfo;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import restfulbooker.api.RestfulBookerClient;
-import ru.playwright.factory.config.TestConfig;
-import ru.playwright.factory.config.TestConfigProvider;
-import ru.playwright.factory.listener.FailureArtifactProvider;
-import ru.playwright.factory.listener.FailureArtifacts;
+import ru.playwright.forge.config.TestConfig;
+import ru.playwright.forge.config.TestConfigProvider;
+import ru.playwright.forge.listener.FailureArtifactProvider;
+import ru.playwright.forge.listener.FailureArtifacts;
 import restfulbooker.models.Booking;
-import ru.playwright.factory.api.ApiResponse;
+import ru.playwright.forge.api.ApiResponse;
 
 import java.util.LinkedHashSet;
 import java.util.Set;

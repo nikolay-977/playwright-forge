@@ -6,9 +6,9 @@ import com.microsoft.playwright.options.WaitUntilState;
 import io.qameta.allure.Step;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import ru.playwright.factory.config.TestConfig;
-import ru.playwright.factory.config.TestConfigProvider;
-import ru.playwright.factory.core.AbstractPage;
+import ru.playwright.forge.config.TestConfig;
+import ru.playwright.forge.config.TestConfigProvider;
+import ru.playwright.forge.core.AbstractPage;
 
 /**
  * Базовый Page Object для сайта https://the-internet.herokuapp.com/.

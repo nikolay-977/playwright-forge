@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>io.github.nikolay-977</groupId>
-    <artifactId>playwright-page-factory</artifactId>
+    <artifactId>playwright-forge</artifactId>
     <version>0.1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
